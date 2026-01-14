@@ -8,11 +8,15 @@
 
 {Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Javascript Program Demo Video](http://youtube.link.goes.here)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+Express - Handles the routing, middleware, and server setup.
+Dotenv - Abe to store secrets such as JWT keys and database URLs safely
+bcrypt - Handles Password Hashing
+Jsonwebtoken - Creates and verifies tokens for login sessions
+MongoDB - A database library
 
 {Describe the programming language that you used and any libraries.}
 
@@ -21,7 +25,7 @@
 {Make a list of websites that you found helpful in this project}
 
 - [Developer Mozilla](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript)
-- [Web Site Name](http://url.link.goes.here)
+- [ExpressJS Crash Course](https://www.youtube.com/watch?v=SccSCuHhOw0)
 
 # Future Work
 
