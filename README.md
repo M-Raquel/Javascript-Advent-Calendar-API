@@ -38,6 +38,10 @@ The language I used was Javascript.
 - [Jsonwebtoken (JWT creation and verification)](https://www.npmjs.com/package/jsonwebtoken)
 - [MDN Web Docs (try/catch)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
 
+# AI Disclaimer
+I used Microsoft Copilot as a support tool while developing this Advent Calendar API. My use of AI focused on learning, debugging, and clarifying concepts rather than generating finished code. Copilot helped me understand error messages, troubleshoot my MongoDB connection setup, and identify why my environment variables were not loading correctly. It also assisted me in reviewing best practices for structuring Express routes and organizing controller logic.
+
+When I asked for help with MongoDB, Copilot guided me through diagnosing missing installations, checking my connection string, and confirming that my .env file was being read properly. I wrote all final code myself and made sure I understood each part before integrating it into the project. In the overal process, AI acted as a learning resource similar to documentation or a tutor.
 
 # Future Work
 In the future I'd like to add the following to this project.
